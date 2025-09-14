@@ -67,3 +67,24 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  .bg-sidebar {
+    @apply bg-muted/20;
+  }
+  .text-sidebar-foreground {
+    @apply text-foreground;
+  }
+  .border-sidebar-border {
+    @apply border-border;
+  }
+  .text-sidebar-accent-foreground {
+    @apply text-accent-foreground;
+  }
+  .bg-sidebar-accent {
+    @apply bg-accent;
+  }
+  .ring-sidebar-ring {
+    @apply ring-ring;
+  }
+}
