@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Zap, Wind, Brain } from "lucide-react";
+import { Zap, Wind, Brain, HeartPulse } from "lucide-react";
 
 const exercises = [
   {
